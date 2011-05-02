@@ -15,6 +15,7 @@ These TODOs can be moved to Issues, if needed.
 * Reset Rerecording Bugfix
 * Add "Finished" State for Movie
 * Async HUD Update
+* Simplify/Improve Background Input
 * Text-based movie?
 
 There might be more...
